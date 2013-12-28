@@ -6,6 +6,8 @@ List of known plugins. For the purpose of this page, _plugin_ (as opposed to "mo
 * https://github.com/deathcap/voxel-inventory-hotbar - hotbar to view and select a subset of player inventory
 * https://github.com/deathcap/voxel-inventory-toolbar - player inventory toolbar
 * https://github.com/deathcap/voxel-workbench - crafting workbench
+* https://github.com/deathcap/voxel-blockdata - store arbitrary per-block data in chunks
+* https://github.com/deathcap/voxel-chest - chests to store your items
 * https://github.com/deathcap/craftingrecipes - recipes for crafting with inventory and itempile modules
 * https://github.com/deathcap/voxel-oculus - Oculus stereo view for voxeljs
 * https://github.com/maxogden/voxel-highlight - highlight or manipulate with the voxel that the player is currently looking at

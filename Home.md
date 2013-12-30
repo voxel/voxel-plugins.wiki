@@ -7,6 +7,7 @@ List of known plugins. For the purpose of this page, _plugin_ (as opposed to "mo
 * https://github.com/deathcap/voxel-inventory-toolbar - player inventory toolbar
 * https://github.com/deathcap/voxel-workbench - crafting workbench
 * https://github.com/deathcap/voxel-blockdata - store arbitrary per-block data in chunks
+* https://github.com/deathcap/voxel-carry - player inventory to carry items
 * https://github.com/deathcap/voxel-chest - chests to store your items
 * https://github.com/deathcap/craftingrecipes - recipes for crafting with inventory and itempile modules
 * https://github.com/deathcap/voxel-oculus - Oculus stereo view for voxeljs
@@ -17,9 +18,12 @@ List of known plugins. For the purpose of this page, _plugin_ (as opposed to "mo
 * https://github.com/deathcap/voxel-reach - reach distance for block breaking and placing
 * https://github.com/deathcap/voxel-mine - mining blocks with damage overlay and variable hardness
 * https://github.com/deathcap/voxel-harvest - add mined blocks from voxel-mine to an inventory
+* https://github.com/deathcap/voxel-pickaxe - pickaxe tools to help you mine
 * https://github.com/deathcap/voxel-use - use items and blocks
 * https://github.com/deathcap/voxel-debris - create and collect voxel debris from exploded voxels
 * https://github.com/deathcap/voxel-land - a terrain generator with grass, dirt, stone, and trees 
+* https://github.com/deathcap/voxel-daylight - simple configurable daytime lighting
+* https://github.com/deathcap/voxel-gamemode - toggle between creative/survival game modes
 * https://github.com/deathcap/voxel-debug - Debug helpers for voxel.js
 * https://github.com/deathcap/voxel-plugins-ui - user interface for voxel-plugins 
 * https://github.com/deathcap/kb-bindings-ui - user interface for kb-bindings

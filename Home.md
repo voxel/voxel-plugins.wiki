@@ -1,6 +1,10 @@
 [voxel-plugins](https://github.com/deathcap/voxel-plugins) - an API for loading and enabling plugins in voxel.js
 
-List of known plugins. For the purpose of this page, _plugin_ (as opposed to "module" or "addon") refers to modules which can be loaded by voxel-plugins, which means they must at least follow the convention of exporting a function accepting (game, opts). Note that the repositories listed here may be unofficial forks with changes not (yet?) incorporated into the upstream projects, and may not necessarily be published on [NPM](https://npmjs.org/) (but do search for the [voxel](https://npmjs.org/browse/keyword/voxel) keyword to find relevant modules, though not necessarily voxel-plugins supported plugins). Modules written not specifically for voxel-plugins may be compatible if they follow similar conventions, and some modules may not be specifically for voxel.js (usually named without the voxel- prefix) but have optional voxel-plugins support. Feel free to add your own plugins here. Without further ado, here is the list:
+List of known plugins.
+
+For the purpose of this page, _plugin_ (as opposed to "module" or "addon") refers to modules which can be loaded by voxel-plugins, which means they must at least follow the convention of exporting a function accepting (game, opts).
+
+Note that the repositories listed here may be unofficial forks with changes not (yet?) incorporated into the upstream projects, and may not necessarily be published on [NPM](https://npmjs.org/) (but do search for the [voxel](https://npmjs.org/browse/keyword/voxel) keyword to find relevant modules, though not necessarily voxel-plugins supported plugins). Modules written not specifically for voxel-plugins may be compatible if they follow similar conventions, and some modules may not be specifically for voxel.js (usually named without the voxel- prefix) but have optional voxel-plugins support. Feel free to add your own plugins here. Without further ado, here is the list:
 
 * https://github.com/deathcap/voxel-registry - register items and blocks
 * https://github.com/deathcap/voxel-inventory-hotbar - hotbar to view and select a subset of player inventory
@@ -27,3 +31,5 @@ List of known plugins. For the purpose of this page, _plugin_ (as opposed to "mo
 * https://github.com/deathcap/voxel-debug - Debug helpers for voxel.js
 * https://github.com/deathcap/voxel-plugins-ui - user interface for voxel-plugins 
 * https://github.com/deathcap/kb-bindings-ui - user interface for kb-bindings
+
+Voxel organization: https://github.com/voxel

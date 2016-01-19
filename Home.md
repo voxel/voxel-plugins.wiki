@@ -1,6 +1,6 @@
 [voxel-plugins](https://github.com/deathcap/voxel-plugins) - an API for loading and enabling plugins in voxel.js
 
-List of known plugins.
+List of known plugins for use with https://github.com/voxel/voxel-engine-stackgl
 
 For the purpose of this page, _plugin_ (as opposed to "module" or "addon") refers to modules which can be loaded by voxel-plugins, which means they must at least follow the convention of exporting a function accepting (game, opts).
 
